@@ -222,7 +222,7 @@ export function Pagination({
                             className={cn(
                                 'flex h-8 min-w-8 items-center justify-center rounded-md border px-2 text-xs tabular-nums transition-colors hover:bg-accent',
                                 link.active &&
-                                    'border-brand-blue bg-brand-blue hover:bg-brand-blue text-white',
+                                    'border-brand-blue bg-brand-blue text-white hover:bg-brand-blue',
                             )}
                             aria-current={link.active ? 'page' : undefined}
                         >

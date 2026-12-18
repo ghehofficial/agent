@@ -385,7 +385,7 @@ export function DataTable<T>(props: DataTableProps<T>) {
 
             {/* Selection bar */}
             {selected.length > 0 && (
-                <div className="bg-brand-blue/5 flex flex-wrap items-center justify-between gap-2 border-b px-4 py-2 text-sm">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b bg-brand-blue/5 px-4 py-2 text-sm">
                     <span className="flex items-center gap-2">
                         <span className="font-medium tabular-nums">
                             {selected.length} selected
@@ -1211,7 +1211,7 @@ function Card<T>({
                 'flex min-w-0 gap-3 rounded-lg border bg-card p-4 shadow-xs',
                 onClick && 'cursor-pointer active:bg-muted/40',
                 selected &&
-                    'border-brand-blue ring-brand-blue/30 ring-1 dark:border-primary dark:ring-primary/30',
+                    'border-brand-blue ring-1 ring-brand-blue/30 dark:border-primary dark:ring-primary/30',
                 className,
             )}
         >

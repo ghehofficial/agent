@@ -7,12 +7,12 @@
     <title>{{ $embed->title }}</title>
     <style>
         *{box-sizing:border-box}
-        body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#111827;background:#fff;height:100vh;display:flex;flex-direction:column}
+        body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#0b2447;background:#fff;height:100vh;display:flex;flex-direction:column}
         header{padding:12px 14px;border-bottom:1px solid #e5e7eb;font-weight:600}
         header small{display:block;font-weight:400;color:#6b7280;font-size:11px}
         #log{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
         .me,.bot{max-width:85%;padding:8px 11px;border-radius:14px;white-space:pre-wrap;word-wrap:break-word}
-        .me{align-self:flex-end;background:#111827;color:#fff;border-top-right-radius:4px}
+        .me{align-self:flex-end;background:#0b2447;color:#fff;border-top-right-radius:4px}
         .bot{align-self:flex-start;background:#f3f4f6;border-top-left-radius:4px}
         .note{font-size:12px;color:#6b7280;padding-left:4px}
         .err{font-size:12px;color:#b91c1c}
@@ -22,7 +22,7 @@
         .ask dd{margin:0;white-space:pre-wrap;word-wrap:break-word}
         .row{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap}
         button{font:inherit;border-radius:8px;border:1px solid #d1d5db;background:#fff;padding:6px 12px;cursor:pointer}
-        button.primary{background:#111827;color:#fff;border-color:#111827}
+        button.primary{background:#0b2447;color:#fff;border-color:#0b2447}
         button:disabled{opacity:.5;cursor:default}
         .chips{display:flex;flex-wrap:wrap;gap:6px}
         .chips button{font-size:12px;border-radius:999px}

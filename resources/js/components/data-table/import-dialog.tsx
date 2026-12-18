@@ -224,7 +224,7 @@ export function ImportDialog({
                                 onDragLeave={() => setDragging(false)}
                                 onDrop={onDrop}
                                 className={cn(
-                                    'hover:border-brand-blue/50 flex cursor-pointer flex-col items-center gap-2 rounded-xl border-2 border-dashed px-4 py-10 text-center transition-colors hover:bg-accent/40',
+                                    'flex cursor-pointer flex-col items-center gap-2 rounded-xl border-2 border-dashed px-4 py-10 text-center transition-colors hover:border-brand-blue/50 hover:bg-accent/40',
                                     dragging &&
                                         'border-brand-blue bg-accent/60',
                                 )}

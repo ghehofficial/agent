@@ -9,9 +9,8 @@
 
 @theme {
     --font-sans:
-        'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
-        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
-        'Noto Color Emoji';
+        'Sora', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+        'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
 
     --radius-lg: var(--radius);
     --radius-md: calc(var(--radius) - 2px);
@@ -59,53 +58,68 @@
     --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
     --color-sidebar-border: var(--sidebar-border);
     --color-sidebar-ring: var(--sidebar-ring);
+
+    /* Ghelys brand palette — fixed values, independent of light/dark mode */
+    --color-brand-navy: #163a6e;
+    --color-brand-blue: #2a63b0;
+    --color-brand-ink: #0b2447;
+    --color-brand-teal: #2ee6c8;
+    --color-brand-teal-deep: #14b8a6;
 }
 
 :root {
+    /* Ghelys mark gradient (navy in light mode) */
+    --logo-from: #2a63b0;
+    --logo-to: #0a1f4d;
+
     --background: oklch(1 0 0);
-    --foreground: oklch(0.145 0 0);
+    --foreground: oklch(0.263 0.072 257.5);
     --card: oklch(1 0 0);
-    --card-foreground: oklch(0.145 0 0);
+    --card-foreground: oklch(0.263 0.072 257.5);
     --popover: oklch(1 0 0);
-    --popover-foreground: oklch(0.145 0 0);
-    --primary: oklch(0.205 0 0);
+    --popover-foreground: oklch(0.263 0.072 257.5);
+    --primary: oklch(0.353 0.099 258);
     --primary-foreground: oklch(0.985 0 0);
-    --secondary: oklch(0.97 0 0);
-    --secondary-foreground: oklch(0.205 0 0);
-    --muted: oklch(0.97 0 0);
-    --muted-foreground: oklch(0.556 0 0);
-    --accent: oklch(0.97 0 0);
-    --accent-foreground: oklch(0.205 0 0);
+    --secondary: oklch(0.972 0.005 258.3);
+    --secondary-foreground: oklch(0.263 0.072 257.5);
+    --muted: oklch(0.972 0.005 258.3);
+    --muted-foreground: oklch(0.5 0.03 258);
+    --accent: oklch(0.95 0.012 258);
+    --accent-foreground: oklch(0.263 0.072 257.5);
     --destructive: oklch(0.577 0.245 27.325);
     --destructive-foreground: oklch(0.577 0.245 27.325);
-    --border: oklch(0.922 0 0);
-    --input: oklch(0.922 0 0);
-    --ring: oklch(0.87 0 0);
+    --border: oklch(0.93 0.012 259.8);
+    --input: oklch(0.93 0.012 259.8);
+    --ring: oklch(0.503 0.136 257);
     --chart-1: oklch(0.646 0.222 41.116);
     --chart-2: oklch(0.6 0.118 184.704);
     --chart-3: oklch(0.398 0.07 227.392);
     --chart-4: oklch(0.828 0.189 84.429);
     --chart-5: oklch(0.769 0.188 70.08);
     --radius: 0.625rem;
-    --sidebar: oklch(0.985 0 0);
-    --sidebar-foreground: oklch(0.145 0 0);
-    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar: oklch(0.985 0.003 258);
+    --sidebar-foreground: oklch(0.263 0.072 257.5);
+    --sidebar-primary: oklch(0.353 0.099 258);
     --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.97 0 0);
-    --sidebar-accent-foreground: oklch(0.205 0 0);
-    --sidebar-border: oklch(0.922 0 0);
-    --sidebar-ring: oklch(0.87 0 0);
+    --sidebar-accent: oklch(0.95 0.012 258);
+    --sidebar-accent-foreground: oklch(0.263 0.072 257.5);
+    --sidebar-border: oklch(0.93 0.012 259.8);
+    --sidebar-ring: oklch(0.503 0.136 257);
 }
 
 .dark {
+    /* Ghelys mark gradient (teal in dark mode) */
+    --logo-from: #5ff5dd;
+    --logo-to: #14b8a6;
+
     --background: oklch(0.145 0 0);
     --foreground: oklch(0.985 0 0);
     --card: oklch(0.145 0 0);
     --card-foreground: oklch(0.985 0 0);
     --popover: oklch(0.145 0 0);
     --popover-foreground: oklch(0.985 0 0);
-    --primary: oklch(0.985 0 0);
-    --primary-foreground: oklch(0.205 0 0);
+    --primary: oklch(0.831 0.145 178.1);
+    --primary-foreground: oklch(0.263 0.072 257.5);
     --secondary: oklch(0.269 0 0);
     --secondary-foreground: oklch(0.985 0 0);
     --muted: oklch(0.269 0 0);
@@ -116,7 +130,7 @@
     --destructive-foreground: oklch(0.637 0.237 25.331);
     --border: oklch(0.269 0 0);
     --input: oklch(0.269 0 0);
-    --ring: oklch(0.439 0 0);
+    --ring: oklch(0.704 0.123 182.5);
     --chart-1: oklch(0.488 0.243 264.376);
     --chart-2: oklch(0.696 0.17 162.48);
     --chart-3: oklch(0.769 0.188 70.08);
@@ -124,20 +138,42 @@
     --chart-5: oklch(0.645 0.246 16.439);
     --sidebar: oklch(0.205 0 0);
     --sidebar-foreground: oklch(0.985 0 0);
-    --sidebar-primary: oklch(0.985 0 0);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.831 0.145 178.1);
+    --sidebar-primary-foreground: oklch(0.263 0.072 257.5);
     --sidebar-accent: oklch(0.269 0 0);
     --sidebar-accent-foreground: oklch(0.985 0 0);
     --sidebar-border: oklch(0.269 0 0);
-    --sidebar-ring: oklch(0.439 0 0);
+    --sidebar-ring: oklch(0.704 0.123 182.5);
+}
+
+/* Mobile tab bar height; zero from md up. */
+:root {
+    --mobile-tab-bar: calc(4rem + env(safe-area-inset-bottom));
+}
+
+@media (width >= 48rem) {
+    :root {
+        --mobile-tab-bar: 0px;
+    }
 }
 
 @layer base {
     * {
-        @apply border-border outline-ring/50;
+        @apply border-border;
     }
 
     body {
         @apply bg-background text-foreground;
+    }
+
+    /* Autofilled boxes keep the theme's colours instead of the browser's pale fill. */
+    input:-webkit-autofill,
+    input:-webkit-autofill:hover,
+    input:-webkit-autofill:focus,
+    textarea:-webkit-autofill,
+    select:-webkit-autofill {
+        -webkit-text-fill-color: var(--foreground);
+        caret-color: var(--foreground);
+        transition: background-color 600000s 0s;
     }
 }

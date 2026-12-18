@@ -30,6 +30,17 @@
             }
         </style>
 
+        <meta name="theme-color" content="#0b2447">
+        <meta name="description" content="An AI agent that works inside your systems. It asks before anything risky and logs every step.">
+
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="{{ config('app.name') }}">
+        <meta property="og:title" content="{{ config('app.name') }}">
+        <meta property="og:description" content="An AI agent that works inside your systems. It asks before anything risky and logs every step.">
+        <meta property="og:url" content="{{ url('/') }}">
+        <meta property="og:image" content="{{ url('/brand/ghelys-app-icon-512.png') }}">
+        <meta name="twitter:card" content="summary">
+
         <link rel="icon" href="/favicon.ico" sizes="any">
         <link rel="icon" href="/favicon.svg" type="image/svg+xml">
         <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -39,7 +50,7 @@
         @viteReactRefresh
         @vite(['resources/css/app.css', 'resources/js/app.tsx', "resources/js/pages/{$page['component']}.tsx"])
         <x-inertia::head>
-            <title>{{ config('app.name', 'Laravel') }}</title>
+            <title>{{ config('app.name', 'Ghelys Agent') }}</title>
         </x-inertia::head>
     </head>
     <body class="font-sans antialiased">

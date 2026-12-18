@@ -1,43 +1,76 @@
-import { Link, usePage } from '@inertiajs/react';
-import AppLogoIcon from '@/components/app-logo-icon';
+import { Link } from '@inertiajs/react';
+import { ArrowLeft } from 'lucide-react';
+import AppLogo from '@/components/app-logo';
 import { home } from '@/routes';
 import type { AuthLayoutProps } from '@/types';
 
+// Mobile first: form column; from lg a Ghelys brand panel joins on the left
 export default function AuthSplitLayout({
     children,
     title,
     description,
 }: AuthLayoutProps) {
-    const { name } = usePage().props;
-
     return (
-        <div className="relative grid h-dvh flex-col items-center justify-center px-8 sm:px-0 lg:max-w-none lg:grid-cols-2 lg:px-0">
-            <div className="relative hidden h-full flex-col bg-muted p-10 text-white lg:flex dark:border-r">
-                <div className="absolute inset-0 bg-zinc-900" />
-                <Link
-                    href={home()}
-                    className="relative z-20 flex items-center text-lg font-medium"
-                >
-                    <AppLogoIcon className="mr-2 size-8 fill-current text-white" />
-                    {name}
+        <div className="grid min-h-svh bg-background lg:grid-cols-[1fr_1.05fr]">
+            <aside className="dark relative hidden overflow-hidden bg-brand-ink p-10 text-white lg:flex lg:flex-col xl:p-14">
+                <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute -top-40 -left-40 size-[32rem] rounded-full bg-brand-teal/10 blur-3xl"
+                />
+                <Link href={home()} className="relative w-fit">
+                    <AppLogo tone="dark" />
                 </Link>
-            </div>
-            <div className="w-full lg:p-8">
-                <div className="mx-auto flex w-full flex-col justify-center space-y-6 sm:w-[350px]">
+
+                <div className="relative my-auto max-w-md py-10">
+                    <h2 className="text-4xl leading-tight font-semibold tracking-tight text-balance">
+                        An agent that works{' '}
+                        <span className="text-brand-teal">
+                            inside your systems.
+                        </span>
+                    </h2>
+                    <p className="mt-4 text-white/70">
+                        It asks before anything risky and logs every step.
+                    </p>
+                </div>
+
+                <p className="relative text-sm text-white/50">
+                    © {new Date().getFullYear()} Ghelys
+                </p>
+            </aside>
+
+            <div className="flex min-h-svh flex-col px-5 py-5 sm:px-8 lg:px-12">
+                <div className="flex items-center justify-between lg:justify-end">
                     <Link
                         href={home()}
-                        className="relative z-20 flex items-center justify-center lg:hidden"
+                        className="lg:hidden"
+                        aria-label="Ghelys Agent home"
                     >
-                        <AppLogoIcon className="h-10 fill-current text-black sm:h-12" />
+                        <AppLogo />
                     </Link>
-                    <div className="flex flex-col items-start gap-2 text-left sm:items-center sm:text-center">
-                        <h1 className="text-xl font-medium">{title}</h1>
-                        <p className="text-sm text-balance text-muted-foreground">
-                            {description}
-                        </p>
-                    </div>
-                    {children}
+                    <Link
+                        href={home()}
+                        className="-mr-2 inline-flex h-11 items-center gap-1.5 rounded-md px-3 text-sm text-muted-foreground hover:bg-accent hover:text-foreground"
+                    >
+                        <ArrowLeft className="size-4" />
+                        Back
+                    </Link>
                 </div>
+
+                <main className="flex flex-1 flex-col pt-10 pb-8 sm:justify-center sm:pt-0">
+                    <div className="mx-auto w-full max-w-sm">
+                        <div className="mb-8">
+                            <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
+                                {title}
+                            </h1>
+                            {description && (
+                                <p className="mt-2 text-muted-foreground">
+                                    {description}
+                                </p>
+                            )}
+                        </div>
+                        {children}
+                    </div>
+                </main>
             </div>
         </div>
     );

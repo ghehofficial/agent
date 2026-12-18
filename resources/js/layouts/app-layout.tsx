@@ -14,7 +14,7 @@ import {
 import { useEffect } from 'react';
 import type { ReactNode } from 'react';
 import { toast } from 'sonner';
-import AppLogoIcon from '@/components/app-logo-icon';
+import AppLogo from '@/components/app-logo';
 import { Button } from '@/components/ui/button';
 import {
     DropdownMenu,
@@ -135,13 +135,12 @@ export default function AppLayout({
                         </SheetContent>
                     </Sheet>
 
-                    <Link href="/" className="flex min-w-0 items-center gap-2">
-                        <span className="flex size-8 shrink-0 items-center justify-center rounded-md bg-primary text-primary-foreground">
-                            <AppLogoIcon className="size-5 fill-current" />
-                        </span>
-                        <span className="truncate text-sm font-semibold">
-                            {name}
-                        </span>
+                    <Link
+                        href="/"
+                        className="min-w-0"
+                        aria-label={`${name} home`}
+                    >
+                        <AppLogo />
                     </Link>
 
                     <nav className="ml-4 hidden items-center gap-1 lg:flex">

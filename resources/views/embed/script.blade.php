@@ -17,7 +17,7 @@
     button.type = 'button';
     button.setAttribute('aria-label', 'Open assistant');
     button.style.cssText = 'position:fixed;z-index:2147483647;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;border:0;cursor:pointer;' +
-        'background:#111827;color:#fff;box-shadow:0 6px 20px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;';
+        'background:#0b2447;color:#fff;box-shadow:0 6px 20px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;';
     button.innerHTML = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>';
     button.addEventListener('click', function () {
         open = !open;

@@ -4,6 +4,8 @@ Every deploy of agent.ghelys.com is a release. Versions are `MAJOR.MONTH.BUILD` 
 
 ## Unreleased
 
+- Ghelys look throughout: the Ghelys logo, colours, font, app icons, sign-in page, error pages and link previews.
+
 ## 1.0.0 — 2026-12-18 15:43
 
 - An AI agent that works inside your systems: give it a task, it reads and writes through your API, asks before anything risky, and logs every step.
@@ -16,4 +18,3 @@ Every deploy of agent.ghelys.com is a release. Versions are `MAJOR.MONTH.BUILD` 
 - Embed the agent on your website as a chat bubble, only on the sites you list.
 - Triggers: start a task from a signed webhook, and an API for your backend.
 - Accounts are invite-only; the outbound guard calls only public https addresses.
-

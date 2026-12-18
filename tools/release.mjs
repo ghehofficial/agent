@@ -1,5 +1,5 @@
 /**
- * Mint the next version of Ghelys from what is waiting under `## Unreleased` in CHANGELOG.md.
+ * Mint the next version of Ghelys Agent from what is waiting under `## Unreleased` in CHANGELOG.md.
  *
  *   npm run release
  *
@@ -7,14 +7,14 @@
  * no bullets, which stops a deploy going out under an old version or with no notes, and stops the
  * same changes being released twice.
  *
- * Versions are `MAJOR.MONTH.BUILD`, counted from the launch month (November 2026, Asia/Manila):
+ * Versions are `MAJOR.MONTH.BUILD`, counted from the launch month (December 2026, Asia/Manila):
  *
- *   MAJOR  the year of service: 1 for the first twelve months, 2 from November 2027, and so on.
- *   MONTH  the month within that year, 0–11 (0 = the anniversary month, November).
+ *   MAJOR  the year of service: 1 for the first twelve months, 2 from December 2027, and so on.
+ *   MONTH  the month within that year, 0–11 (0 = the anniversary month, December).
  *   BUILD  the deploy number within that month, starting at 0 and reset whenever MONTH changes.
  *
- * So the launch was 1.0.0, the next deploy in November 2026 is 1.0.1, the first in December 2026
- * is 1.1.0, and the first in November 2027 is 2.0.0. The result is valid semver and sorts in
+ * So the launch is 1.0.0, the next deploy in December 2026 is 1.0.1, the first in January 2027
+ * is 1.1.0, and the first in December 2027 is 2.0.0. The result is valid semver and sorts in
  * release order. MAJOR and MONTH come from the date alone; only BUILD depends on version.json.
  */
 
@@ -22,7 +22,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const LAUNCH = { year: 2026, month: 11 };
+const LAUNCH = { year: 2026, month: 12 };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const changelogPath = path.join(root, 'CHANGELOG.md');

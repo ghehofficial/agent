@@ -4,6 +4,8 @@ Every deploy of agent.ghelys.com is a release. Versions are `MAJOR.MONTH.BUILD` 
 
 ## Unreleased
 
+## 1.0.1 — 2026-12-18 20:09
+
 - Ghelys look throughout: the Ghelys logo, colours, font, app icons, sign-in page, error pages and link previews.
 
 ## 1.0.0 — 2026-12-18 15:43
